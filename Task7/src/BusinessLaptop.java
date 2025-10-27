@@ -5,4 +5,10 @@ public class BusinessLaptop extends Laptop {
         super(model, price);
         this.weight = weight;
     }
+
+    @Override
+    public void displayInfo() {
+        super.displayInfo();
+        System.out.println("Weight: " + weight + " kg");
+    }
 }
