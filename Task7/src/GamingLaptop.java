@@ -5,4 +5,10 @@ public class GamingLaptop extends Laptop {
         super(model, price);
         this.gpu = gpu;
     }
+
+    @Override
+    public void displayInfo() {
+        super.displayInfo();
+        System.out.println("GPU: " + gpu);
+    }
 }
